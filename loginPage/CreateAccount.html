@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Green Valley University Library</title>
+    <link rel="stylesheet" href="CreateAccount.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="image">
+                <img src="Logo.jpg" alt="logo" height="50" width="50">
+            </div>
+            <div class="heading">
+                <h1>Dr. Babasaheb Ambedkar Technological University, Lonere, Raigad</h1>
+            </div>
+        </div>
+        <hr>
+        <h2>Create Account</h2>
+        
+        <div class="form-container">
+            <form action="user_dashboard.html" method="POST"> 
+                <div class="input-group"> 
+                    <label for="prn">Enter PRN</label> 
+                    <input type="text" id="PRN" name="PRN" required> 
+                </div> 
+                <div class="input-group"> 
+                    <label for="name">Enter Name</label> 
+                    <input type="text" id="name" name="name" required> 
+                </div>
+                <div class="input-group"> 
+                    <label for="password">Password</label> 
+                    <input type="password" id="password" name="password" required> 
+                </div>
+                <button type="submit">Submit</button> 
+            </form>
+
+            <p>Do you have  account? <a href="LoginUerPage.html">Login here</a></p>
+            <p>Admin? <a href="LoginAdminPage.html">Login here</a></p>
+        </div>
+    </div>
+</body>
+</html>

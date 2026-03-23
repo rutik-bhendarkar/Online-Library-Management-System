@@ -1,0 +1,140 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; /* Optional: Background color */
+    background-image: url("BackGroundImage.avif");
+    background-size: cover;
+    text-decoration: none;
+   
+}
+
+.container {
+    width: 80%;
+    max-width: 700px;
+    margin: 150px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+    display: flex;
+    align-items: center; /* Center vertically */
+    margin-bottom: 20px; /* Space below the header */
+}
+
+.image {
+    margin-right: 10px; /* Space between logo and text */
+}
+
+.heading h1{
+    display: flex;
+    text-align: center;
+    font-size: 27px; /* Adjust font size as needed */
+    margin: 0; /* Remove default margin */
+}
+
+h2 {
+    margin-top: 0; /* Remove margin above h2 */
+}
+
+form {
+    display: flex;
+    flex-direction: column; /* Stack form elements vertically */
+}
+
+.log_out{
+    display: flex;
+    justify-content: right;
+}
+
+.panel{
+    height: 50px;
+    width: 100%;
+    background-color:rgb(241, 233, 233);
+    display: flex;
+    justify-content: right;
+    text-align: center;
+    font-size: 12px;
+    border:0.1px solid black;
+    margin-right: 30px;
+}
+
+.dashboared{
+    width: 130px;
+    margin-top:7px;
+    
+}
+.issued{
+    width: 130px;
+    margin-top:7px;
+    
+}
+.amount{
+    
+        width: 130px;
+        margin-top:7px;
+  
+}
+button{
+    background-color: rgb(251, 2, 2);
+    color: white;
+    border-radius: 3px;
+    border-color: red;
+}
+
+.shop-section{
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: space-evenly;
+    background-color: transparent
+   
+}
+.box{
+    border: 0.5px solid black;
+    height: 130px;
+    width: 30%;
+    background-color: white;
+    padding: 20px 0px 20px;
+    margin-top: 15px;
+}
+
+.box-img{
+  height: 100px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.box-content{
+   margin-left: 1rem;
+   margin-right: 1rem;
+}
+
+.box-content p{
+    color: green;
+}
+.space{
+    height: 50px;
+}
+.name{
+    width: 100px;
+}
+.name:hover{
+    background-color: rgb(240, 236, 236);
+}
+h1:hover{
+    background-color: rgb(240, 236, 236);
+}
+button:hover{
+    background-color: rgb(240, 236, 236);
+    color: black;
+}
+.panel:hover{
+    background-color: rgb(228, 222, 222);
+}
+.box:hover{
+    background-color: rgb(228, 222, 222);
+}
